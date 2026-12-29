@@ -1,0 +1,13 @@
+# geïnstalleerde pakketten, gedownloade modellen en tussenbeelden
+bron/v
+bron/mm
+bron/mdl
+bron/voices
+bron/*.onnx
+bron/*.onnx.json
+bron/sheet.png
+bron/zoom.png
+bron/masks.png
+bron/z?.png
+__pycache__/
+.env*
